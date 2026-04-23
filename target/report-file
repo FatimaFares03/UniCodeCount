@@ -1,0 +1,15 @@
+Successful: getNormalizedEntries1() 2 
+Successful: getUnnormalizedEntries1() 2 
+Successful: getNormalizedEntries2() 2 
+Successful: getUnnormalizedEntries2() 2 
+AfterAll: null UniCodeCountTest 8 
+Successful: getNormalizedEntries1() 2 
+Successful: getUnnormalizedEntries1() 2 
+Successful: getNormalizedEntries2() 2 
+Successful: getUnnormalizedEntries2() 2 
+AfterAll: null UniCodeCountTest 8 
+Successful: getNormalizedEntries1() 2 
+Successful: getUnnormalizedEntries1() 2 
+Successful: getNormalizedEntries2() 2 
+Successful: getUnnormalizedEntries2() 2 
+AfterAll: null UniCodeCountTest 8 
